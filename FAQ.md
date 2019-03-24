@@ -8,7 +8,7 @@ Wekan is used in most countries of the world, so by making Wekan use minimal res
 
 ## What is Actix.rs?
 
-https://actix.rs is fastest web framework available anywhere, made with Rust.
+https://actix.rs is [fastest](https://www.techempower.com/benchmarks/#section=data-r16&hw=ph&test=plaintext) web framework available anywhere, made with Rust.
 
 ## Why not Go?
 
